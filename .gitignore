@@ -1,0 +1,9 @@
+out/
+cache/
+broadcast/
+deployments/rehearsal/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
